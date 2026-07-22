@@ -20,27 +20,11 @@
 
 ---
 
-## The villain: representation collapse
-
-There's a trivially "perfect" cheat:
-
-```
-   Encoder(everything) = [7, 7, 7, ..., 7]   → prediction is always right → loss 0 → useless
-```
-
-**The fix (I-JEPA / V-JEPA):** break the symmetry.
-* Target encoder = a slow **moving average (EMA)** of the online encoder
-* **Stop-gradient** on the target side — the teacher isn't allowed to chase the student
-* No contrastive negatives needed
-
-> Much of the *art* of designing a V-JEPA is just: **stop it from collapsing.**
-
-
----
-
 ## V-JEPA — add time
 
 *Revisiting Feature Prediction for Learning Visual Representations from Video (Meta, 2024)*
+
+<img src="images/V-JEPA.png" style="width: 30%; height: auto; margin: 12px auto; display: block;">
 
 * Mask big **spatio-temporal tubes** — whole regions across *all* frames (~90% masked).
 * You can't cheat by copying a neighbouring frame → the encoder is forced to model **motion and change over time**.

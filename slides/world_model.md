@@ -1,6 +1,8 @@
 ## V-JEPA 2 — the embedding *plans*
 
-*V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning (Meta, 2025)*
+*V-JEPA 2 (Meta, 2025)*
+
+<img src="images/V-JEPA-2.png" style="width: 50%; height: auto; margin: 10px auto; display: block;">
 
 * Pretrain on **1M+ hours** of internet video (~1B-param encoder).
 * Then freeze it and train a small **action-conditioned** predictor on just **62 hours** of robot video:
@@ -10,8 +12,6 @@
 ```
 
 * **Planning = search for actions** whose predicted future embedding lands closest to a **goal image's** embedding.
-
-> Give it a photo of the goal. It imagines futures in embedding space and picks the actions that get there.
 
 ---
 
@@ -26,7 +26,7 @@
 
 ---
 
-## Collapse, solved properly (the LeJEPA turn)
+## Collapse, solved properly
 
 For years, not-collapsing meant a **bag of tricks**: EMA teachers, stop-gradients, momentum & temperature schedules, output whitening. Fragile, poorly understood.
 

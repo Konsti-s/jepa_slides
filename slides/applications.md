@@ -21,4 +21,4 @@ The pattern — *encode, mask, predict in latent space, don't collapse* — trav
 * 🩻 **Medical 3D** — Vol-JEPA
 * 🗣️ **Audio, time-series, point clouds** — a growing zoo of "*-JEPA" papers
 
-> One idea, retargeted. That's usually the sign of a real idea.
+> One idea, retargeted.
